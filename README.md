@@ -16,13 +16,13 @@
 <br>
 
 <div> 
-  <a href = "mailto:sarahgbarros@hotymail"><img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" target="_blank"></a>
+  <a href = "mailto:sarahgbarros@hotmail"><img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" target="_blank"></a>
   <a href="https://www.linkedin.com/in/sarah-barros-63379826b/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
 </div>
 
 ## GitHub Stats ⚡
 <div>
-  <a href="https://github.com/Gabrielle-Ribeiro">
+  <a href="https://github.com/sarahgbarros">
   <center>
     <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sarahgbarros&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="centered image">
   </center>
