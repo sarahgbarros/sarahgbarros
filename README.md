@@ -1,7 +1,6 @@
 ### ✨ Hi there, I'm Gabi! ✨
 
-- Software Engineering Student.
-- Intern at Sidia
+- Software Engineer Trainee.
 
 
 ### Languages 💻:
