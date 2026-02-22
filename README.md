@@ -1,6 +1,6 @@
 ### ✨ Hi there, I'm Gabi! ✨
 
-- Software Engineer Trainee.
+- Software Engineer.
 
 
 ### Languages 💻:
