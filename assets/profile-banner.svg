@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="300" viewBox="0 0 1040 300" role="img" aria-labelledby="title desc">
+<title id="title">Gabi Barros — Software Engineer</title><desc id="desc">Backend, Cloud, and AI. A midnight-purple banner with a geometric orbit illustration.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171421"/><stop offset="1" stop-color="#282039"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#bd8fea" stop-opacity=".34"/><stop offset="1" stop-color="#9d70e0" stop-opacity="0"/></radialGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e6b8ff"/><stop offset="1" stop-color="#f2aebf"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ba99d6" stroke-opacity=".08"/></pattern>
+ <clipPath id="frame"><rect x="1" y="1" width="1038" height="298" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="1040" height="300" fill="url(#bg)"/>
+ <circle cx="855" cy="139" r="245" fill="url(#glow)"/>
+ <rect x="664" width="376" height="300" fill="url(#grid)"/>
+ <path d="M603 300C680 227 716 250 775 300M738 0C789 47 873 35 956 0" fill="none" stroke="#b995e6" stroke-opacity=".15"/>
+ <rect x="1" y="1" width="1038" height="298" rx="24" fill="none" stroke="#584561" stroke-width="2"/>
+ <rect x="53" y="45" width="5" height="19" rx="2.5" fill="#e5a9ea"/>
+ <text x="72" y="60" fill="#dbb9f5" font-family="Verdana,Arial,sans-serif" font-size="14" letter-spacing="3" font-weight="bold">SOFTWARE ENGINEER</text>
+ <text x="49" y="139" fill="#fff6fc" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="700" letter-spacing="-3">Gabi Barros<tspan fill="#e8b4f5">.</tspan></text>
+ <text x="54" y="185" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#d9cde4">Backend <tspan fill="#d9a9f3">/</tspan> Cloud <tspan fill="#d9a9f3">/</tspan> AI</text>
+ <line x1="54" y1="216" x2="566" y2="216" stroke="#b69ac5" stroke-opacity=".26"/>
+ <text x="54" y="250" fill="#c2b5d0" font-family="Arial,Helvetica,sans-serif" font-size="17">Building systems, automating workflows and solving problems.</text>
+ <g transform="translate(842 150)">
+  <circle r="112" fill="none" stroke="#bb95ed" stroke-opacity=".22"/>
+  <circle r="88" fill="none" stroke="#dfb5f3" stroke-opacity=".5" stroke-dasharray="3 8" stroke-width="1.5"/>
+  <ellipse rx="132" ry="52" transform="rotate(-34)" fill="none" stroke="#d7a5f6" stroke-opacity=".8" stroke-width="2"/>
+  <ellipse rx="132" ry="52" transform="rotate(34)" fill="none" stroke="#f3b0bc" stroke-opacity=".42" stroke-width="2"/>
+  <circle r="65" fill="#231a34" stroke="#cd9ff2" stroke-width="1.5"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-17-19L-38 0l21 19M17-19L38 0 17 19M7-27L-7 27"/></g>
+  <circle cx="-94" cy="71" r="5" fill="#f2b6c8"/><circle cx="97" cy="-68" r="5" fill="#dcb6ff"/><circle cx="108" cy="60" r="3" fill="#efb7d0"/>
+ </g>
+ <path d="M966 35v20m-10-10h20M710 228v16m-8-8h16" stroke="#e0b8f1" stroke-linecap="round" stroke-opacity=".75" stroke-width="1.7"/>
+</g></svg>
