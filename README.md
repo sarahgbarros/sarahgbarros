@@ -47,7 +47,12 @@ Hey, I'm Gabi! A software engineer from Brazil, passionate about building reliab
 
 <div align="center">
   <a href="https://github.com/sarahgbarros/SmartNews"><img src="./assets/smartnews-card.svg" width="420" alt="SmartNews — AI-powered news curation, asynchronous processing and AI summaries. Django, Celery, Redis, Gemini."/></a>
+  <a href="https://github.com/sarahgbarros/GameAlt"><img src="./assets/gamealt-card.svg" width="420" alt="GameAlt — Real-time robot control API. Bluetooth and serial robots with Blockly. Python, FastAPI, WebSockets, PySerial."/></a>
+
+  <br/><br/>
+
   <a href="https://github.com/sarahgbarros/portfolio"><img src="./assets/portfolio-card.svg" width="420" alt="Portfolio and Blog — bilingual personal site and technical writing, ready for cloud deployment. Next.js, TypeScript, Tailwind, GCP."/></a>
+  <a href="https://github.com/sarahgbarros/lastfm-collage-automation"><img src="./assets/lastfm-card.svg" width="420" alt="Last.fm Collage — Python automation for Last.fm collages."/></a>
 
   <br/><br/>
 
